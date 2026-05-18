@@ -26,6 +26,7 @@
 
 ## 🏆 Certifications & Achievements
 
+- Data Analysis with Python - IBM
 - Cleared JLPT N4
 - Cleared NAT N5
 
